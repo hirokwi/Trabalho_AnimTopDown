@@ -1,0 +1,267 @@
+body,
+html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #777777;
+}
+
+::-webkit-scrollbar {
+    width: 1px;
+}
+
+::-webkit-scrollbar-track {
+    background: #777777;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #123006ad;
+}
+
+#background {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+    width: 1050px;
+    height: 800px;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    text-align: center;
+    border-radius: 19px;
+    background-color: #777777;
+}
+
+#prin {
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 1px;
+    border-radius: 19px;
+    border: 3px solid rgb(41, 54, 35);
+}
+
+#arvore1 {
+    position: absolute;
+    height: 725px;
+    top: 25px;
+    left: -19px;
+    z-index: 2;
+}
+
+#arvore2 {
+    position: absolute;
+    height: 725px;
+    top: -80px;
+    left: -310px;
+    z-index: 3;
+    transform: rotate(100px)
+}
+
+#sprite {
+    background: url("../Imgs/spritebom.png") 0 0;
+    height: 250px;
+    width: 145px;
+    animation: spriteleft 1s steps(3) infinite, move-sprite 50s linear infinite, mudar 50s steps(1) infinite;
+    position: absolute;
+    transform: scale(0.15);
+    top: 10px;
+    left: 10px;
+}
+
+@keyframes mudar {
+    0% {
+        background-position-y: -1150px;
+    }
+
+    7.5% {
+        background-position-y: -900px;
+    }
+
+    11% {
+        background-position-y: -1150px;
+    }
+
+    16% {
+        background-position-y: -900px;
+    }
+
+    18% {
+        background-position-y: -1150px;
+    }
+
+    24% {
+        background-position-y: -0px;
+    }
+
+    35% {
+        background-position-y: -0px;
+    }
+
+    37.5% {
+        background-position-y: -0px;
+    }
+
+    50% {
+        background-position-y: -0px;
+    }
+
+    51% {
+        background-position-y: -0px;
+    }
+
+    52% {
+        background-position-y: -0px;
+    }
+
+    58% {
+        background-position-y: -1150px;
+    }
+
+    62% {
+        background-position-y: -0px;
+    }
+
+    63% {
+        background-position-y: -1150px;
+    }
+
+    70% {
+        background-position-y: -900px;
+    }
+
+    77% {
+        background-position-y: -1150px;
+    }
+
+    85% {
+        background-position-y: -1150px;
+    }
+
+    100% {
+        background-position-y: -1150px;
+    }
+}
+
+
+@keyframes spriteleft {
+    from {
+        background-position-x: 0px;
+    }
+
+    to {
+        background-position-x: -480px;
+    }
+}
+
+@keyframes move-sprite {
+    0% {
+        top: 343px;
+        left: 850px;
+        opacity: 0.01;
+    }
+
+    2% {
+        opacity: 1;
+    }
+
+    7.5% {
+        top: 343px;
+        left: 550px;
+    }
+
+    11% {
+        left: 550px;
+        top: 220px;
+    }
+
+    16% {
+        left: 340px;
+        top: 220px;
+    }
+
+    18% {
+        left: 335px;
+        top: 125px;
+    }
+
+    24% {
+        left: 85px;
+        top: 125px;
+    }
+
+    35% {
+        left: 90px;
+        top: 580px;
+        opacity: 1;
+    }
+
+    37.5% {
+        left: 90px;
+        top: 586px;
+        opacity: 0.01;
+    }
+
+    50% {
+        left: 90px;
+        top: 586px;
+        opacity: 0;
+    }
+
+    51% {
+        top: -50px;
+        left: 748px;
+        opacity: 0.01;
+    }
+
+    52% {
+        opacity: 1;
+    }
+
+    58% {
+        top: 200px;
+        left: 748px;
+    }
+
+    62% {
+        top: 200PX;
+        left: 685px;
+    }
+
+    63% {
+        top: 220PX;
+        left: 685px;
+    }
+
+    70% {
+        top: 220px;
+        left: 340px;
+    }
+
+    77% {
+        left: 335px;
+        top: 125px;
+    }
+
+    85% {
+        left: 50px;
+        top: 125px;
+        opacity: 1;
+    }
+
+    87.5% {
+        left: 44px;
+        top: 125px;
+        opacity: 0.01;
+    }
+
+    100% {
+        opacity: 0;
+        left: 44px;
+        top: 125px;
+    }
+} 
